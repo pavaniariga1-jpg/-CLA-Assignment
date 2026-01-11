@@ -1,4 +1,4 @@
-package pavani;EH
+package pavani;
 
 public class Demo {
 	public static void main(String [] args) {
